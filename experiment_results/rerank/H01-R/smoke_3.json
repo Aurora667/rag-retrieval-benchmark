@@ -1,0 +1,166 @@
+{
+    "experiment": "H01-R",
+    "rerank_model": "qwen3.7-text-rerank",
+    "rerank_instruct": "Given a technical question, retrieve relevant passages that directly answer the question.",
+    "questions": 3,
+    "top_n": 5,
+    "mean_candidate_pool_size": 7.666666666666667,
+    "candidate_pool_recall": 1.0,
+    "baseline": {
+        "recall": 1.0,
+        "precision": 0.02395349694648392,
+        "iou": 0.02395349694648392,
+        "recall_scores": [
+            1.0,
+            1.0,
+            1.0
+        ],
+        "precision_scores": [
+            0.02736549165120594,
+            0.032703936813525854,
+            0.011791062374719963
+        ],
+        "per_corpus": {
+            "state_of_the_union": {
+                "questions": 3,
+                "recall": 1.0,
+                "precision": 0.02395349694648392,
+                "iou": 0.02395349694648392
+            }
+        }
+    },
+    "reranked": {
+        "recall": 1.0,
+        "precision": 0.02380026383720191,
+        "iou": 0.02380026383720191,
+        "recall_scores": [
+            1.0,
+            1.0,
+            1.0
+        ],
+        "precision_scores": [
+            0.02771579565472695,
+            0.032475490196078434,
+            0.011209505660800359
+        ],
+        "per_corpus": {
+            "state_of_the_union": {
+                "questions": 3,
+                "recall": 1.0,
+                "precision": 0.02380026383720191,
+                "iou": 0.02380026383720191
+            }
+        }
+    },
+    "recall_improvement": 0.0,
+    "precision_improvement": -0.00015323310928200967,
+    "iou_improvement": -0.00015323310928200967,
+    "recall_loss_after_rerank": 0.0,
+    "better_questions": 0,
+    "worse_questions": 0,
+    "equal_questions": 3,
+    "top5_overlap_with_rrf": 0.7333333333333334,
+    "api_requests": 0,
+    "api_candidate_pairs": 0,
+    "cache_hits": 3,
+    "rerank_wall_seconds": 0.0040166999970097095,
+    "original_api_latency": {
+        "samples": 3,
+        "mean_ms": 322.26620000074035,
+        "p50_ms": 149.87640000254032,
+        "p95_ms": 618.7915200003772,
+        "p99_ms": 660.4728640001849
+    },
+    "fresh_api_latency": null,
+    "reranked_ids": [
+        [
+            15,
+            16,
+            10,
+            9,
+            8
+        ],
+        [
+            17,
+            18,
+            16,
+            8,
+            25
+        ],
+        [
+            9,
+            5,
+            10,
+            8,
+            695
+        ]
+    ],
+    "reranked_details": [
+        [
+            {
+                "chunk_id": 15,
+                "rerank_score": 0.8322319563488275
+            },
+            {
+                "chunk_id": 16,
+                "rerank_score": 0.8088607500047663
+            },
+            {
+                "chunk_id": 10,
+                "rerank_score": 0.5899061569542475
+            },
+            {
+                "chunk_id": 9,
+                "rerank_score": 0.3110553351743226
+            },
+            {
+                "chunk_id": 8,
+                "rerank_score": 0.2620143834626869
+            }
+        ],
+        [
+            {
+                "chunk_id": 17,
+                "rerank_score": 0.8388720261441085
+            },
+            {
+                "chunk_id": 18,
+                "rerank_score": 0.2809072806259175
+            },
+            {
+                "chunk_id": 16,
+                "rerank_score": 0.23446740272671157
+            },
+            {
+                "chunk_id": 8,
+                "rerank_score": 0.13086444908876915
+            },
+            {
+                "chunk_id": 25,
+                "rerank_score": 0.12869938383529017
+            }
+        ],
+        [
+            {
+                "chunk_id": 9,
+                "rerank_score": 0.8112387410581484
+            },
+            {
+                "chunk_id": 5,
+                "rerank_score": 0.16766423231329902
+            },
+            {
+                "chunk_id": 10,
+                "rerank_score": 0.1609353566104555
+            },
+            {
+                "chunk_id": 8,
+                "rerank_score": 0.0485151450120187
+            },
+            {
+                "chunk_id": 695,
+                "rerank_score": 0.044149610488541435
+            }
+        ]
+    ]
+}

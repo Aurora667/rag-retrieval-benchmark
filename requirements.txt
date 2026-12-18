@@ -1,0 +1,28 @@
+﻿# Tested with Python 3.11.18
+
+# Original evaluation framework
+tiktoken==0.14.0
+fuzzywuzzy==0.18.0
+pandas==3.0.6
+numpy==1.26.4
+tqdm==4.70.2
+python-Levenshtein==0.28.0
+attrs==26.1.0
+
+# Chroma and compatibility dependencies
+chromadb==0.5.5
+chroma-hnswlib==0.7.6
+posthog==5.4.0
+
+# Model APIs
+openai==3.65.0
+anthropic==2.18.0
+httpx==0.29.0
+python-dotenv==1.2.4
+
+# Milvus
+pymilvus==2.6.18
+
+# Supporting utilities
+PyYAML==6.0.4
+tenacity==9.1.4

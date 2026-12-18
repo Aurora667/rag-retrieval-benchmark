@@ -2,3 +2,41 @@
 *.egg-info
 __pycache__/
 **/__pycache__/
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python environment and build artifacts
+.venv/
+venv/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+build/
+dist/
+
+# Local caches and databases
+experiment_cache/
+*.sqlite
+*.sqlite3
+*.db
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary files and logs
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+
+# Milvus persistence
+infrastructure/milvus/volumes/
+volumes/
+

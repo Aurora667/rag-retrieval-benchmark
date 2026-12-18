@@ -1,0 +1,45 @@
+{
+    "metric": "IP",
+    "index_type": "HNSW",
+    "embedding_model": "qwen3.7-text-embedding",
+    "dimension": 1024,
+    "total_chunks": 1187,
+    "questions": 472,
+    "top_k": 5,
+    "build_params": {
+        "M": 16,
+        "efConstruction": 100
+    },
+    "search_params": {
+        "ef": 50
+    },
+    "collection": "ragbench_r03_metric_ip_c29fc113",
+    "insert_flush_seconds": 4.122694300000148,
+    "build_seconds": 1.2373876000019663,
+    "load_seconds": 2.692429099999572,
+    "index_info": {
+        "M": "16",
+        "efConstruction": "100",
+        "metric_type": "IP",
+        "index_type": "HNSW",
+        "field_name": "embedding",
+        "index_name": "embedding_index",
+        "total_rows": 1187,
+        "indexed_rows": 1187,
+        "pending_index_rows": 0,
+        "state": "Finished"
+    },
+    "recall": 0.9261344535270651,
+    "precision": 0.03768064103216029,
+    "iou": 0.03764557982313638,
+    "exact_recall": 0.9261344535270651,
+    "exact_precision": 0.037707174986491836,
+    "ann_recall": 0.989406779661017,
+    "overlap_with_hnsw_cosine": 0.9949152542372882,
+    "batch_latency_ms": 251.9780999973591,
+    "batch_qps": 1873.1786611810585,
+    "mean_latency_ms": 8.222709110059903,
+    "p50_latency_ms": 7.657100000869832,
+    "p95_latency_ms": 12.08301000042411,
+    "p99_latency_ms": 15.062910000669971
+}

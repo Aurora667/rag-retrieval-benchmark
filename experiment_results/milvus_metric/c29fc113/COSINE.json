@@ -1,0 +1,45 @@
+{
+    "metric": "COSINE",
+    "index_type": "HNSW",
+    "embedding_model": "qwen3.7-text-embedding",
+    "dimension": 1024,
+    "total_chunks": 1187,
+    "questions": 472,
+    "top_k": 5,
+    "build_params": {
+        "M": 16,
+        "efConstruction": 100
+    },
+    "search_params": {
+        "ef": 50
+    },
+    "collection": "ragbench_r03_metric_cosine_c29fc113",
+    "insert_flush_seconds": 4.7469769999988785,
+    "build_seconds": 1.2372402000000875,
+    "load_seconds": 2.0596331999986432,
+    "index_info": {
+        "M": "16",
+        "efConstruction": "100",
+        "metric_type": "COSINE",
+        "index_type": "HNSW",
+        "field_name": "embedding",
+        "index_name": "embedding_index",
+        "total_rows": 1187,
+        "indexed_rows": 1187,
+        "pending_index_rows": 0,
+        "state": "Finished"
+    },
+    "recall": 0.9261344535270651,
+    "precision": 0.03768064103216029,
+    "iou": 0.03764557982313638,
+    "exact_recall": 0.9261344535270651,
+    "exact_precision": 0.037707174986491836,
+    "ann_recall": 0.9877118644067796,
+    "overlap_with_hnsw_cosine": 1.0,
+    "batch_latency_ms": 303.4473999978218,
+    "batch_qps": 1555.4590350861076,
+    "mean_latency_ms": 8.364462500024166,
+    "p50_latency_ms": 7.615350001287879,
+    "p95_latency_ms": 11.806535000505392,
+    "p99_latency_ms": 16.245666998656823
+}
